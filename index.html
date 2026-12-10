@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Film Grain, give a photo a real camera finish</title>
+    <meta
+      name="description"
+      content="A free tool that adds film grain, sensor noise and a touch of lens softness to a picture that looks too clean. Runs in your browser, nothing is uploaded."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b5cf6' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 3v7.5M20.8 7.5l-6.5 3.8M20.8 16.5l-6.5-3.8M12 21v-7.5M3.2 16.5l6.5-3.8M3.2 7.5l6.5 3.8'/%3E%3C/svg%3E"
+    />
+    <script>
+      // Pick the theme before the first paint, so the page does not flash.
+      try {
+        var kept = localStorage.getItem('film-grain-theme');
+        var dark = !window.matchMedia('(prefers-color-scheme: light)').matches;
+        document.documentElement.dataset.theme = kept || (dark ? 'dark' : 'light');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
