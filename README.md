@@ -14,8 +14,8 @@ Made and given away by [CMeIn](https://cmein.com).
 | :---: | :---: | :---: |
 | <img src="docs/screen-dark.png" width="320" alt="Film Grain with a sample image loaded, the comparison handle halfway across, the finished half visibly grainy"> | <img src="docs/screen-light.png" width="320" alt="The same screen in the light theme"> | <img src="docs/screen-phone.png" width="150" alt="Film Grain at phone width, the comparison on top and the controls below it"> |
 
-The repository is called `Remove-ai-from-photo` after the idea it started as. This is what it
-became, and the name of the tool is Film Grain.
+This started life as an idea about removing things from a picture. It ended up as the opposite:
+it adds back what a real camera puts there and a render leaves out.
 
 ## Use
 
